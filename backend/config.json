@@ -1,0 +1,3 @@
+{
+  "connectionString": "mongodb+srv://testuser:testuser123@notesapp.jjzub6q.mongodb.net/notesapp?retryWrites=true&w=majority"
+}
